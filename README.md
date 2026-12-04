@@ -20,10 +20,8 @@ py -3.11 -m venv .venv
 
 Open http://127.0.0.1:8000. The first generation can take longer while Ollama loads the model. Initial package installation and model download require internet access. Generation uses the local endpoint on port 11434.
 
-## Demonstrate and submit
+## Example
 
-1. Click the count_vowels example, then **Generate function**.
-2. Read the generated code. Check that it handles uppercase vowels and returns zero on an empty string. Expected examples are count_vowels("Education") == 5 and count_vowels("") == 0.
-3. Once the response appears, use Win + Shift + S to capture the title, model name, prompt and generated function together. Save it as screenshot.png beside this README.
-4. Create a public GitHub repository. Upload app/main.py (preserving the app folder), requirements.txt, README.md and screenshot.png. Verify the files are visible when signed out.
-5. Submit the public repository URL, the completed app/main.py and the working-app screenshot.
+The screenshot below shows the assistant generating a Python function that counts vowels in a string.
+
+![Gradio app showing the count_vowels prompt and generated Python function](screenshot.png)
